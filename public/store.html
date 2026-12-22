@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>eBook Store - PUSTAKGHAR</title>
+<meta name="description" content="Browse and search all PDF eBooks at PUSTAKGHAR.">
+<meta name="theme-color" content="#0e6b40">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header id="site-header"></header>
+<main>
+  <div class="page-head"><div class="container"><div class="crumbs"><a href="/">Home</a> / Store</div><h1>eBook Store</h1></div></div>
+  <div class="container mt mb">
+    <form class="filters" id="filters">
+      <div><label for="f-q">Search</label><input id="f-q" name="q" type="search" placeholder="Title or author"></div>
+      <div><label for="f-cat">Category</label><select id="f-cat" name="category"><option value="">All categories</option></select></div>
+      <div><label for="f-sort">Sort by</label>
+        <select id="f-sort" name="sort"><option value="new">Newest</option><option value="price_asc">Price: low to high</option><option value="price_desc">Price: high to low</option><option value="title">Title A-Z</option></select></div>
+      <div><label for="f-min">Min price (Rs)</label><input id="f-min" name="min" type="number" min="0" inputmode="numeric" placeholder="0"></div>
+      <div><label for="f-max">Max price (Rs)</label><input id="f-max" name="max" type="number" min="0" inputmode="numeric" placeholder="Any"></div>
+      <div><button class="btn btn-block" type="submit">Apply</button></div>
+    </form>
+    <p class="muted" id="result-count" aria-live="polite"></p>
+    <div id="results"><div class="spinner" role="status"></div></div>
+    <div class="pager hidden" id="pager">
+      <button class="btn btn-outline btn-sm" id="prev" type="button">&larr; Previous</button>
+      <span id="page-info" class="muted"></span>
+      <button class="btn btn-outline btn-sm" id="next" type="button">Next &rarr;</button>
+    </div>
+  </div>
+</main>
+<footer id="site-footer"></footer>
+<script src="/js/common.js"></script>
+<script src="/js/store.js"></script>
+</body>
+</html>

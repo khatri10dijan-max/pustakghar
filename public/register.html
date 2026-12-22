@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Create account - PUSTAKGHAR</title>
+<meta name="theme-color" content="#0e6b40">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header id="site-header"></header>
+<main>
+  <div class="auth-wrap">
+    <div class="auth-card">
+      <h1>Create your account</h1>
+      <p class="muted">It is free and takes less than a minute.</p>
+      <div id="form-error" class="alert alert-error hidden" role="alert"></div>
+      <form id="register-form" novalidate>
+        <div class="field"><label for="name">Full name</label><input id="name" name="name" type="text" autocomplete="name" required maxlength="80"></div>
+        <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" inputmode="email" required></div>
+        <div class="field"><label for="password">Password</label><input id="password" name="password" type="password" autocomplete="new-password" minlength="8" required><div class="hint">At least 8 characters.</div></div>
+        <div class="field"><label for="password2">Confirm password</label><input id="password2" name="password2" type="password" autocomplete="new-password" required></div>
+        <button class="btn btn-block" type="submit">Create account</button>
+        <p class="hint center mt">By creating an account you agree to our <a href="/policies.html#terms">Terms</a> and <a href="/policies.html#privacy">Privacy policy</a>.</p>
+      </form>
+      <p class="center mt muted">Already have an account? <a href="/login.html" id="to-login">Log in</a></p>
+    </div>
+  </div>
+</main>
+<footer id="site-footer"></footer>
+<script src="/js/common.js"></script>
+<script src="/js/auth.js"></script>
+</body>
+</html>

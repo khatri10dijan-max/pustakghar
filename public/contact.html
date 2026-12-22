@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact Us - PUSTAKGHAR</title>
+<meta name="description" content="Questions about an order or a book? Send us a message.">
+<meta name="theme-color" content="#0e6b40">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header id="site-header"></header>
+<main>
+  <div class="page-head"><div class="container"><div class="crumbs"><a href="/">Home</a> / Contact</div><h1>Contact us</h1></div></div>
+  <div class="container two-col">
+    <div>
+      <h2>We are happy to help</h2>
+      <p>Have a question about an order, a payment or a book? Send us a message and we will reply by email.</p>
+      <ul>
+        <li><strong>Payment problems:</strong> include your order number (see My Library &rarr; Purchase history).</li>
+        <li><strong>Download problems:</strong> tell us the book title and the email you registered with.</li>
+        <li><strong>Authors &amp; publishers:</strong> tell us about your book and we will get back to you.</li>
+      </ul>
+      <!-- Store owner: add your real phone number, email address and office address here. -->
+    </div>
+    <div class="panel">
+      <div id="c-msg" class="alert hidden" role="alert"></div>
+      <form id="contact-form" novalidate>
+        <div class="field"><label for="c-name">Your name</label><input id="c-name" type="text" autocomplete="name" required maxlength="80"></div>
+        <div class="field"><label for="c-email">Email</label><input id="c-email" type="email" autocomplete="email" inputmode="email" required></div>
+        <div class="field"><label for="c-subject">Subject</label><input id="c-subject" type="text" required maxlength="120"></div>
+        <div class="field"><label for="c-message">Message</label><textarea id="c-message" required maxlength="3000"></textarea></div>
+        <button class="btn btn-block" type="submit">Send message</button>
+      </form>
+    </div>
+  </div>
+</main>
+<footer id="site-footer"></footer>
+<script src="/js/common.js"></script>
+<script src="/js/contact.js"></script>
+</body>
+</html>

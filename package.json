@@ -1,0 +1,16 @@
+{
+  "name": "pustakghar",
+  "version": "1.0.0",
+  "description": "PUSTAKGHAR - a self-hosted eBook selling website (Node.js + SQLite, no third-party backend).",
+  "private": true,
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "create-admin": "node --disable-warning=ExperimentalWarning scripts/create-admin.js",
+    "seed-demo": "node --disable-warning=ExperimentalWarning scripts/seed-demo.js",
+    "test": "node --disable-warning=ExperimentalWarning tests/selftest.js"
+  }
+}

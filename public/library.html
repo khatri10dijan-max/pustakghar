@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Library - PUSTAKGHAR</title>
+<meta name="theme-color" content="#0e6b40">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header id="site-header"></header>
+<main>
+  <div class="page-head"><div class="container"><div class="crumbs"><a href="/">Home</a> / My Library</div><h1>My Library</h1><p class="muted" id="hello"></p></div></div>
+  <div class="container mt mb">
+    <div class="tabs" role="tablist">
+      <button class="tab active" role="tab" id="tab-books" type="button">My books</button>
+      <button class="tab" role="tab" id="tab-orders" type="button">Purchase history</button>
+      <button class="tab" role="tab" id="tab-account" type="button">Account</button>
+    </div>
+    <div id="panel-books"><div class="spinner" role="status"></div></div>
+    <div id="panel-orders" class="hidden"></div>
+    <div id="panel-account" class="hidden">
+      <div class="panel auth-card-lite">
+        <h2>Change password</h2>
+        <div id="pw-msg" class="alert hidden" role="alert"></div>
+        <form id="pw-form">
+          <div class="field"><label for="cur">Current password</label><input id="cur" type="password" autocomplete="current-password" required></div>
+          <div class="field"><label for="new">New password</label><input id="new" type="password" autocomplete="new-password" minlength="8" required><div class="hint">At least 8 characters. Other devices will be logged out.</div></div>
+          <button class="btn" type="submit">Update password</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</main>
+<footer id="site-footer"></footer>
+<script src="/js/common.js"></script>
+<script src="/js/library.js"></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin - PUSTAKGHAR</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#073d25">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/css/style.css">
+<link rel="stylesheet" href="/admin/admin.css">
+</head>
+<body class="admin">
+<header class="admin-top">
+  <div class="container admin-bar">
+    <a class="logo logo-light" href="/admin"><span>PUSTAKGHAR</span> <small>Admin</small></a>
+    <div class="admin-links"><a href="/" target="_blank" rel="noopener">View site</a><button class="link-light" id="admin-logout" type="button">Log out</button></div>
+  </div>
+  <nav class="admin-tabs container" id="admin-tabs" aria-label="Admin sections">
+    <a href="#dashboard" data-tab="dashboard">Dashboard</a>
+    <a href="#books" data-tab="books">Books</a>
+    <a href="#categories" data-tab="categories">Categories</a>
+    <a href="#orders" data-tab="orders">Orders</a>
+    <a href="#customers" data-tab="customers">Customers</a>
+    <a href="#messages" data-tab="messages">Messages <span class="dot hidden" id="msg-dot"></span></a>
+  </nav>
+</header>
+<main class="container admin-main" id="view"><div class="spinner" role="status"></div></main>
+<script src="/js/common.js"></script>
+<script src="/admin/admin.js"></script>
+</body>
+</html>
